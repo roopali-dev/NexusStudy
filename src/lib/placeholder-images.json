@@ -8,75 +8,183 @@
     },
     {
       "id": "c-book-1",
-      "description": "Book cover for 'The C Programming Language'",
-      "imageUrl": "https://images.unsplash.com/photo-1763905180945-977cd687f7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9ncmFtbWluZyUyMGJvb2t8ZW58MHx8fHwxNzY3NTQwNTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "programming book"
+      "description": "Abstract cover for a C programming book.",
+      "imageUrl": "https://images.unsplash.com/photo-1765445666054-b039548214d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9ncmFtbWluZyUyMGFic3RyYWN0fGVufDB8fHx8MTc2NzU0NTI4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "programming abstract"
     },
     {
       "id": "c-book-2",
-      "description": "Book cover for 'C Programming: A Modern Approach'",
-      "imageUrl": "https://images.unsplash.com/photo-1477124508671-45ba8ede458f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2RlJTIwYm9va3xlbnwwfHx8fDE3Njc1ODYwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "code book"
+      "description": "Geometric cover for a C programming book.",
+      "imageUrl": "https://images.unsplash.com/photo-1765445665911-de7564a6e994?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2RlJTIwZ2VvbWV0cmljfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code geometric"
+    },
+    {
+      "id": "c-book-3",
+      "description": "Minimalist cover for a C programming book.",
+      "imageUrl": "https://images.unsplash.com/photo-1623593476737-0fc80f6be51d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwbWluaW1hbHxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech minimal"
+    },
+    {
+      "id": "c-book-4",
+      "description": "Typographic cover for a C programming book.",
+      "imageUrl": "https://images.unsplash.com/photo-1672308627194-9a2c28daa17a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0eXBvZ3JhcGh5JTIwY29kZXxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "typography code"
+    },
+    {
+      "id": "c-book-5",
+      "description": "Retro cover for a C programming book.",
+      "imageUrl": "https://images.unsplash.com/photo-1639395241103-9c855f93a90c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZXRybyUyMGNvbXB1dGVyfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retro computer"
     },
     {
       "id": "java-book-1",
-      "description": "Book cover for 'Effective Java'",
-      "imageUrl": "https://images.unsplash.com/photo-1624267583657-6ad9c184fae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNobm9sb2d5JTIwYm9va3xlbnwwfHx8fDE3Njc1ODYwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "technology book"
+      "description": "Abstract cover for a Java programming book.",
+      "imageUrl": "https://images.unsplash.com/photo-1592342001587-51d958a5bed3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGxpbmVzfGVufDB8fHx8MTc2NzU4NzgwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract lines"
     },
     {
       "id": "java-book-2",
-      "description": "Book cover for 'Head First Java'",
-      "imageUrl": "https://images.unsplash.com/photo-1613667810162-db612b5ba916?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb21wdXRlciUyMGJvb2t8ZW58MHx8fHwxNzY3NTg2MDc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "computer book"
+      "description": "A cup of coffee on a book, referencing Java.",
+      "imageUrl": "https://images.unsplash.com/photo-1569231082737-c54d1a8ebc14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2ZmZWUlMjBib29rfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee book"
+    },
+    {
+      "id": "java-book-3",
+      "description": "Modern design for a Java book.",
+      "imageUrl": "https://images.unsplash.com/photo-1636969386919-b90cad8216e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBkZXNpZ258ZW58MHx8fHwxNzY3NTc4MDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern design"
+    },
+    {
+      "id": "java-book-4",
+      "description": "Architectural lines on a Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1680538993511-35da40ff05eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmNoaXRlY3R1cmUlMjBsaW5lc3xlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architecture lines"
+    },
+    {
+      "id": "java-book-5",
+      "description": "Digital landscape for a Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648568618549-792f70b2942c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlnaXRhbCUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3Njc0ODIwNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital landscape"
     },
     {
       "id": "python-book-1",
-      "description": "Book cover for 'Automate the Boring Stuff with Python'",
-      "imageUrl": "https://images.unsplash.com/photo-1679110451343-f3e151ba42f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxweXRob24lMjBib29rfGVufDB8fHx8MTc2NzU4NjA3NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "python book"
+      "description": "A snake illustration for a Python book.",
+      "imageUrl": "https://images.unsplash.com/photo-1747352141523-88260e646c96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHl0aG9uJTIwc25ha2V8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "python snake"
     },
     {
       "id": "python-book-2",
-      "description": "Book cover for 'Fluent Python'",
-      "imageUrl": "https://images.unsplash.com/photo-1565229284535-2cbbe3049123?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9ncmFtbWluZyUyMGd1aWRlfGVufDB8fHx8MTc2NzU4NjA3NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "programming guide"
+      "description": "Clean, modern cover for a Python book.",
+      "imageUrl": "https://images.unsplash.com/photo-1649083047090-fd89bf55b893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjbGVhbiUyMG1vZGVybnxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clean modern"
+    },
+    {
+      "id": "python-book-3",
+      "description": "Data visualization graphic for a Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXRhJTIwdmlzdWFsaXphdGlvbnxlbnwwfHx8fDE3Njc1MjE0Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "python-book-4",
+      "description": "Abstract circuitry for a Python book.",
+      "imageUrl": "https://images.unsplash.com/photo-1749006590475-4592a5dbf99f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGNpcmN1aXRzfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract circuits"
+    },
+    {
+      "id": "python-book-5",
+      "description": "A book cover with many small geometric shapes.",
+      "imageUrl": "https://images.unsplash.com/photo-1598273575501-b95cf997a62d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2VvbWV0cmljJTIwc2hhcGVzfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric shapes"
     },
     {
       "id": "dsa-book-1",
-      "description": "Book cover for 'Introduction to Algorithms'",
-      "imageUrl": "https://images.unsplash.com/photo-1662962160191-82e99c70d3d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbGdvcml0aG0lMjB0ZXh0Ym9va3xlbnwwfHx8fDE3Njc1ODYwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "algorithm textbook"
+      "description": "A maze or labyrinth, representing algorithms.",
+      "imageUrl": "https://images.unsplash.com/photo-1766933181227-c7b5dca4b819?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXplJTIwYWxnb3JpdGhtfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "maze algorithm"
     },
     {
       "id": "dsa-book-2",
-      "description": "Book cover for 'Grokking Algorithms'",
-      "imageUrl": "https://images.unsplash.com/photo-1750020113722-a05659a1d6db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXRhJTIwc3RydWN0dXJlc3xlbnwwfHx8fDE3Njc1ODYwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "data structures"
+      "description": "Interconnected nodes for a data structures book.",
+      "imageUrl": "https://images.unsplash.com/photo-1717503167660-83e29da2e4a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxub2RlcyUyMG5ldHdvcmt8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nodes network"
+    },
+    {
+      "id": "dsa-book-3",
+      "description": "A brain graphic, representing problem solving.",
+      "imageUrl": "https://images.unsplash.com/photo-1577401239170-897942555fb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxicmFpbiUyMGxvZ2ljfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brain logic"
+    },
+    {
+      "id": "dsa-book-4",
+      "description": "A tree data structure visualization.",
+      "imageUrl": "https://images.unsplash.com/photo-1629448515928-1a22022b61de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmVlJTIwc3RydWN0dXJlfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tree structure"
+    },
+    {
+      "id": "dsa-book-5",
+      "description": "A key and lock, for 'cracking the interview'.",
+      "imageUrl": "https://images.unsplash.com/photo-1600504535369-63434b3c9324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a2V5JTIwbG9ja3xlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "key lock"
     },
     {
       "id": "dbms-book-1",
-      "description": "Book cover for 'Database System Concepts'",
-      "imageUrl": "https://images.unsplash.com/photo-1671696081958-44dab0030395?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXRhYmFzZSUyMGJvb2t8ZW58MHx8fHwxNzY3NTg2MDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "database book"
+      "description": "Organized file cabinets, representing databases.",
+      "imageUrl": "https://images.unsplash.com/photo-1640494828784-8d535fd40558?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaWxlJTIwY2FiaW5ldHxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "file cabinet"
     },
     {
       "id": "dbms-book-2",
-      "description": "Book cover for 'SQL in 10 Minutes'",
-      "imageUrl": "https://images.unsplash.com/photo-1733759845506-e197dbc047c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcWwlMjBndWlkZXxlbnwwfHx8fDE3Njc1ODYwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sql guide"
+      "description": "Clean, structured data grid.",
+      "imageUrl": "https://images.unsplash.com/photo-1750020113759-5abbefc29466?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXRhJTIwZ3JpZHxlbnwwfHx8fDE3Njc1ODc4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data grid"
+    },
+    {
+      "id": "dbms-book-3",
+      "description": "Server racks for a database book.",
+      "imageUrl": "https://images.unsplash.com/photo-1683322499436-f4383dd59f5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzZXJ2ZXIlMjByYWNrc3xlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "server racks"
+    },
+    {
+      "id": "dbms-book-4",
+      "description": "Network lines connecting points.",
+      "imageUrl": "https://images.unsplash.com/photo-1762424361843-afd35cbd9706?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuZXR3b3JrJTIwbGluZXN8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "network lines"
+    },
+    {
+      "id": "dbms-book-5",
+      "description": "A blueprint design, for 'designing applications'.",
+      "imageUrl": "https://images.unsplash.com/photo-1764740093413-0faeb443f764?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibHVlcHJpbnQlMjBkZXNpZ258ZW58MHx8fHwxNzY3NTEzMDc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blueprint design"
     },
     {
       "id": "web-book-1",
-      "description": "Book cover for 'Eloquent JavaScript'",
-      "imageUrl": "https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWIlMjBkZXZlbG9wbWVudHxlbnwwfHx8fDE3Njc1ODYwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "web development"
+      "description": "A wireframe of a website.",
+      "imageUrl": "https://images.unsplash.com/photo-1648260296289-ab882814a005?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2Vic2l0ZSUyMHdpcmVmcmFtZXxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website wireframe"
     },
     {
       "id": "web-book-2",
-      "description": "Book cover for 'HTML and CSS: Design and Build Websites'",
-      "imageUrl": "https://images.unsplash.com/photo-1667039487487-2af414218c49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNpZ24lMjBib29rfGVufDB8fHx8MTc2NzU4NjA3NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "design book"
+      "description": "Color swatches for a design book.",
+      "imageUrl": "https://images.unsplash.com/photo-1740324974142-e8f56fc5463b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb2xvciUyMHN3YXRjaGVzfGVufDB8fHx8MTc2NzUwMzA0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "color swatches"
+    },
+    {
+      "id": "web-book-3",
+      "description": "A globe with network lines.",
+      "imageUrl": "https://images.unsplash.com/photo-1599479342143-bf01de1c3024?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbnRlcm5ldCUyMGdsb2JlfGVufDB8fHx8MTc2NzUxODA1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "internet globe"
+    },
+    {
+      "id": "web-book-4",
+      "description": "Question marks for 'You Don't Know JS'.",
+      "imageUrl": "https://images.unsplash.com/photo-1633613286848-e6f43bbafb8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWVzdGlvbiUyMG1hcmt8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "question mark"
+    },
+    {
+      "id": "web-book-5",
+      "description": "A magnifying glass over code.",
+      "imageUrl": "https://images.unsplash.com/photo-1767481732738-dbbb4540fb44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2RlJTIwaW5zcGVjdHxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code inspect"
     }
   ]
 }
