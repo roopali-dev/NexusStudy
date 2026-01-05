@@ -40,7 +40,7 @@ const generateUniqueContent = (title: string, author: string, chapterIndexes: nu
   return content;
 };
 
-const bookData: Category[] = [
+const bookData: Omit<Category, 'books'> & { books: Omit<Book, 'id' | 'categoryId' | 'categoryName'>[] }[] = [
   {
     id: 'c-programming',
     name: 'C Programming',
@@ -110,22 +110,19 @@ const bookData: Category[] = [
 ];
 
 
-export const categories = bookData.map(category => ({
+export const categories: Category[] = bookData.map(category => ({
   id: category.id,
   name: category.name,
-  books: category.books.map(book => ({...book}))
+  books: category.books.map(book => ({
+    ...book,
+    id: `${category.id}-${book.title.toLowerCase().replace(/\s+/g, '-')}`,
+    categoryId: category.id,
+    categoryName: category.name
+  }))
 }));
 
 export const popularSearches = [
     "Java basics", "C pointer tutorial", "Python data science", "SQL joins", "React hooks"
 ];
 
-export const allBooks: Book[] = bookData.flatMap(category => 
-  category.books.map(book => ({
-    ...book,
-    categoryId: category.id,
-    categoryName: category.name
-  }))
-);
-
-    
+export const allBooks: Book[] = categories.flatMap(category => category.books);
