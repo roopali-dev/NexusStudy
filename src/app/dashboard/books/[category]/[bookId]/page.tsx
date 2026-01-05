@@ -40,11 +40,7 @@ export default function BookPage({ params }: BookPageProps) {
             </div>
           </div>
           {book.content.split('\n\n').map((paragraph, index) => (
-             paragraph.startsWith('#') ? (
-                <h2 key={index} className='text-2xl font-semibold mt-8 mb-4'>{paragraph.replace(/#/g, '').trim()}</h2>
-             ) : (
-                <p key={index}>{paragraph}</p>
-             )
+             <p key={index}>{paragraph}</p>
           ))}
         </div>
         <aside className="relative">
