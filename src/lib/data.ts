@@ -1,3 +1,4 @@
+
 export type Book = {
   id: string;
   title: string;
@@ -60,7 +61,7 @@ const bookData: Category[] = [
         { title: 'Java: The Complete Reference', author: 'Herbert Schildt', coverImage: 'java-book-3', content: generateUniqueContent('Java: The Complete Reference', 'Herbert Schildt', [2, 1, 3]) },
         { title: 'Core Java Volume I', author: 'Cay S. Horstmann', coverImage: 'java-book-4', content: generateUniqueContent('Core Java Volume I', 'Cay S. Horstmann', [3, 4, 1]) },
         { title: 'Thinking in Java', author: 'Bruce Eckel', coverImage: 'java-book-5', content: generateUniqueContent('Thinking in Java', 'Bruce Eckel', [4, 0, 2]) },
-    ]),
+    ],
   },
   {
     id: 'python-programming',
@@ -71,7 +72,7 @@ const bookData: Category[] = [
         { title: 'Python Crash Course', author: 'Eric Matthes', coverImage: 'python-book-3', content: generateUniqueContent('Python Crash Course', 'Eric Matthes', [1, 2, 3]) },
         { title: 'Learning Python', author: 'Mark Lutz', coverImage: 'python-book-4', content: generateUniqueContent('Learning Python', 'Mark Lutz', [4, 0, 3]) },
         { title: 'Effective Python', author: 'Brett Slatkin', coverImage: 'python-book-5', content: generateUniqueContent('Effective Python', 'Brett Slatkin', [0, 4, 2]) },
-    ]),
+    ],
   },
   {
     id: 'data-structures',
@@ -82,7 +83,7 @@ const bookData: Category[] = [
         { title: 'The Algorithm Design Manual', author: 'Steven S. Skiena', coverImage: 'dsa-book-3', content: generateUniqueContent('The Algorithm Design Manual', 'Steven S. Skiena', [1, 4, 2]) },
         { title: 'Data Structures and Algorithms in Java', author: 'Robert Lafore', coverImage: 'dsa-book-4', content: generateUniqueContent('Data Structures and Algorithms in Java', 'Robert Lafore', [0, 3, 4]) },
         { title: 'Cracking the Coding Interview', author: 'Gayle Laakmann McDowell', coverImage: 'dsa-book-5', content: generateUniqueContent('Cracking the Coding Interview', 'Gayle Laakmann McDowell', [2, 0, 1]) },
-    ]),
+    ],
   },
   {
     id: 'dbms',
@@ -93,7 +94,7 @@ const bookData: Category[] = [
         { title: 'Fundamentals of Database Systems', author: 'Ramez Elmasri', coverImage: 'dbms-book-3', content: generateUniqueContent('Fundamentals of Database Systems', 'Ramez Elmasri', [0, 4, 1]) },
         { title: 'Database Management Systems', author: 'Raghu Ramakrishnan', coverImage: 'dbms-book-4', content: generateUniqueContent('Database Management Systems', 'Raghu Ramakrishnan', [2, 3, 0]) },
         { title: 'Designing Data-Intensive Applications', author: 'Martin Kleppmann', coverImage: 'dbms-book-5', content: generateUniqueContent('Designing Data-Intensive Applications', 'Martin Kleppmann', [1, 0, 4]) },
-    ]),
+    ],
   },
   {
     id: 'web-programming',
@@ -104,7 +105,7 @@ const bookData: Category[] = [
         { title: 'Learning Web Design', author: 'Jennifer Robbins', coverImage: 'web-book-3', content: generateUniqueContent('Learning Web Design', 'Jennifer Robbins', [3, 0, 2]) },
         { title: 'You Don\'t Know JS Yet', author: 'Kyle Simpson', coverImage: 'web-book-4', content: generateUniqueContent('You Don\'t Know JS Yet', 'Kyle Simpson', [4, 1, 3]) },
         { title: 'CSS Secrets', author: 'Lea Verou', coverImage: 'web-book-5', content: generateUniqueContent('CSS Secrets', 'Lea Verou', [1, 2, 4]) },
-    ]),
+    ],
   },
 ];
 
@@ -126,3 +127,5 @@ export const allBooks: Book[] = bookData.flatMap(category =>
     categoryName: category.name
   }))
 );
+
+    
