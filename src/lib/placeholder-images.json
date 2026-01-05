@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "heroLanding",
+      "description": "A modern study environment with a student using a laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1546953304-5d96f43c2e94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwbGlicmFyeXxlbnwwfHx8fDE3Njc1NDUwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student library"
+    },
+    {
+      "id": "c-book-1",
+      "description": "Book cover for 'The C Programming Language'",
+      "imageUrl": "https://images.unsplash.com/photo-1763905180945-977cd687f7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9ncmFtbWluZyUyMGJvb2t8ZW58MHx8fHwxNzY3NTQwNTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "programming book"
+    },
+    {
+      "id": "c-book-2",
+      "description": "Book cover for 'C Programming: A Modern Approach'",
+      "imageUrl": "https://images.unsplash.com/photo-1477124508671-45ba8ede458f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2RlJTIwYm9va3xlbnwwfHx8fDE3Njc1ODYwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code book"
+    },
+    {
+      "id": "java-book-1",
+      "description": "Book cover for 'Effective Java'",
+      "imageUrl": "https://images.unsplash.com/photo-1624267583657-6ad9c184fae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNobm9sb2d5JTIwYm9va3xlbnwwfHx8fDE3Njc1ODYwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology book"
+    },
+    {
+      "id": "java-book-2",
+      "description": "Book cover for 'Head First Java'",
+      "imageUrl": "https://images.unsplash.com/photo-1613667810162-db612b5ba916?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb21wdXRlciUyMGJvb2t8ZW58MHx8fHwxNzY3NTg2MDc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer book"
+    },
+    {
+      "id": "python-book-1",
+      "description": "Book cover for 'Automate the Boring Stuff with Python'",
+      "imageUrl": "https://images.unsplash.com/photo-1679110451343-f3e151ba42f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxweXRob24lMjBib29rfGVufDB8fHx8MTc2NzU4NjA3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "python book"
+    },
+    {
+      "id": "python-book-2",
+      "description": "Book cover for 'Fluent Python'",
+      "imageUrl": "https://images.unsplash.com/photo-1565229284535-2cbbe3049123?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9ncmFtbWluZyUyMGd1aWRlfGVufDB8fHx8MTc2NzU4NjA3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "programming guide"
+    },
+    {
+      "id": "dsa-book-1",
+      "description": "Book cover for 'Introduction to Algorithms'",
+      "imageUrl": "https://images.unsplash.com/photo-1662962160191-82e99c70d3d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbGdvcml0aG0lMjB0ZXh0Ym9va3xlbnwwfHx8fDE3Njc1ODYwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "algorithm textbook"
+    },
+    {
+      "id": "dsa-book-2",
+      "description": "Book cover for 'Grokking Algorithms'",
+      "imageUrl": "https://images.unsplash.com/photo-1750020113722-a05659a1d6db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXRhJTIwc3RydWN0dXJlc3xlbnwwfHx8fDE3Njc1ODYwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data structures"
+    },
+    {
+      "id": "dbms-book-1",
+      "description": "Book cover for 'Database System Concepts'",
+      "imageUrl": "https://images.unsplash.com/photo-1671696081958-44dab0030395?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXRhYmFzZSUyMGJvb2t8ZW58MHx8fHwxNzY3NTg2MDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "database book"
+    },
+    {
+      "id": "dbms-book-2",
+      "description": "Book cover for 'SQL in 10 Minutes'",
+      "imageUrl": "https://images.unsplash.com/photo-1733759845506-e197dbc047c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcWwlMjBndWlkZXxlbnwwfHx8fDE3Njc1ODYwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sql guide"
+    },
+    {
+      "id": "web-book-1",
+      "description": "Book cover for 'Eloquent JavaScript'",
+      "imageUrl": "https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWIlMjBkZXZlbG9wbWVudHxlbnwwfHx8fDE3Njc1ODYwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web development"
+    },
+    {
+      "id": "web-book-2",
+      "description": "Book cover for 'HTML and CSS: Design and Build Websites'",
+      "imageUrl": "https://images.unsplash.com/photo-1667039487487-2af414218c49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNpZ24lMjBib29rfGVufDB8fHx8MTc2NzU4NjA3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design book"
+    }
+  ]
 }
