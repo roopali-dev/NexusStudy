@@ -8,189 +8,783 @@
     },
     {
       "id": "c-book-1",
-      "description": "Abstract cover for a C programming book.",
-      "imageUrl": "https://images.unsplash.com/photo-1762242298589-582f5f6c3fb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9ncmFtbWluZyUyMGFic3RyYWN0fGVufDB8fHx8MTc2NzU0NTI4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Abstract C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762242298589-582f5f6c3fb1?w=600&h=800",
       "imageHint": "programming abstract"
     },
     {
       "id": "c-book-2",
-      "description": "Geometric cover for a C programming book.",
-      "imageUrl": "https://images.unsplash.com/photo-1765445665911-de7564a6e994?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2RlJTIwZ2VvbWV0cmljfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Geometric C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1765445665911-de7564a6e994?w=600&h=800",
       "imageHint": "code geometric"
     },
     {
       "id": "c-book-3",
-      "description": "Minimalist cover for a C programming book.",
-      "imageUrl": "https://images.unsplash.com/photo-1712597784971-26efcf1f2147?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVjaCUyMG1pbmltYWx8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Minimalist C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1712597784971-26efcf1f2147?w=600&h=800",
       "imageHint": "tech minimal"
     },
     {
       "id": "c-book-4",
-      "description": "Typographic cover for a C programming book.",
-      "imageUrl": "https://images.unsplash.com/photo-1763571083747-2ca951007073?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0eXBvZ3JhcGh5JTIwY29kZXxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Typographic C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1763571083747-2ca951007073?w=600&h=800",
       "imageHint": "typography code"
     },
     {
       "id": "c-book-5",
-      "description": "Retro cover for a C programming book.",
-      "imageUrl": "https://images.unsplash.com/photo-1571845615528-6d8d60c459ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXRybyUyMGNvbXB1dGVyfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Retro C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1571845615528-6d8d60c459ef?w=600&h=800",
       "imageHint": "retro computer"
     },
     {
+      "id": "c-book-6",
+      "description": "Reference C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1517512006864-7edc3b933137?w=600&h=800",
+      "imageHint": "code inspect"
+    },
+    {
+      "id": "c-book-7",
+      "description": "Visual C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?w=600&h=800",
+      "imageHint": "geometric shapes"
+    },
+    {
+      "id": "c-book-8",
+      "description": "Outline C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1746470427586-66ed7b83a502?w=600&h=800",
+      "imageHint": "data grid"
+    },
+    {
+      "id": "c-book-9",
+      "description": "Modern C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648475236029-9fff821a84e2?w=600&h=800",
+      "imageHint": "clean modern"
+    },
+    {
+      "id": "c-book-10",
+      "description": "Introductory C book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762424361843-afd35cbd9706?w=600&h=800",
+      "imageHint": "network lines"
+    },
+    {
       "id": "java-book-1",
-      "description": "Abstract cover for a Java programming book.",
-      "imageUrl": "https://images.unsplash.com/photo-1521114978264-2223e08aa0d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGxpbmVzfGVufDB8fHx8MTc2NzU4NzgwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Abstract Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1521114978264-2223e08aa0d2?w=600&h=800",
       "imageHint": "abstract lines"
     },
     {
       "id": "java-book-2",
-      "description": "A cup of coffee on a book, referencing Java.",
-      "imageUrl": "https://images.unsplash.com/photo-1578589335615-9e804277a5af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2ZmZWUlMjBib29rfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Coffee cup Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1578589335615-9e804277a5af?w=600&h=800",
       "imageHint": "coffee book"
     },
     {
       "id": "java-book-3",
-      "description": "Modern design for a Java book.",
-      "imageUrl": "https://images.unsplash.com/photo-1643193855567-df3430740538?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBkZXNpZ258ZW58MHx8fHwxNzY3NTc4MDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Modern Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1643193855567-df3430740538?w=600&h=800",
       "imageHint": "modern design"
     },
     {
       "id": "java-book-4",
-      "description": "Architectural lines on a Java book cover.",
-      "imageUrl": "https://images.unsplash.com/photo-1743208552232-a091090f5e1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcmNoaXRlY3R1cmUlMjBsaW5lc3xlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Architectural Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1743208552232-a091090f5e1b?w=600&h=800",
       "imageHint": "architecture lines"
     },
     {
       "id": "java-book-5",
-      "description": "Digital landscape for a Java book cover.",
-      "imageUrl": "https://images.unsplash.com/photo-1648568618549-792f70b2942c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlnaXRhbCUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3Njc0ODIwNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Digital landscape Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648568618549-792f70b2942c?w=600&h=800",
       "imageHint": "digital landscape"
     },
     {
+      "id": "java-book-6",
+      "description": "Effective Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1737268421113-e79734b2cca3?w=600&h=800",
+      "imageHint": "brain logic"
+    },
+    {
+      "id": "java-book-7",
+      "description": "OOP Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1683204108556-71950e77d888?w=600&h=800",
+      "imageHint": "tree structure"
+    },
+    {
+      "id": "java-book-8",
+      "description": "Comprehensive Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1569235186275-626cb53b83ce?w=600&h=800",
+      "imageHint": "file cabinet"
+    },
+    {
+      "id": "java-book-9",
+      "description": "Teamwork Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?w=600&h=800",
+      "imageHint": "nodes network"
+    },
+    {
+      "id": "java-book-10",
+      "description": "Beginner Java book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1697268037348-41ad8adda0cf?w=600&h=800",
+      "imageHint": "maze algorithm"
+    },
+    {
       "id": "python-book-1",
-      "description": "A snake illustration for a Python book.",
-      "imageUrl": "https://images.unsplash.com/photo-1546992743-6baeb1d6b07d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxweXRob24lMjBzbmFrZXxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Snake illustration Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1546992743-6baeb1d6b07d?w=600&h=800",
       "imageHint": "python snake"
     },
     {
       "id": "python-book-2",
-      "description": "Clean, modern cover for a Python book.",
-      "imageUrl": "https://images.unsplash.com/photo-1648475236029-9fff821a84e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xlYW4lMjBtb2Rlcm58ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Clean modern Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648475236029-9fff821a84e2?w=600&h=800",
       "imageHint": "clean modern"
     },
     {
       "id": "python-book-3",
-      "description": "Data visualization graphic for a Python book cover.",
-      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXRhJTIwdmlzdWFsaXphdGlvbnxlbnwwfHx8fDE3Njc1MjE0Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Data visualization Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=600&h=800",
       "imageHint": "data visualization"
     },
     {
       "id": "python-book-4",
-      "description": "Abstract circuitry for a Python book.",
-      "imageUrl": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMGNpcmN1aXRzfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Abstract circuitry Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?w=600&h=800",
       "imageHint": "abstract circuits"
     },
     {
       "id": "python-book-5",
-      "description": "A book cover with many small geometric shapes.",
-      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnZW9tZXRyaWMlMjBzaGFwZXN8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Geometric shapes Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?w=600&h=800",
       "imageHint": "geometric shapes"
     },
     {
+      "id": "python-book-6",
+      "description": "Brain-friendly Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1737268421113-e79734b2cca3?w=600&h=800",
+      "imageHint": "brain logic"
+    },
+    {
+      "id": "python-book-7",
+      "description": "Computing Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1571845615528-6d8d60c459ef?w=600&h=800",
+      "imageHint": "retro computer"
+    },
+    {
+      "id": "python-book-8",
+      "description": "Automation Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1625675714908-fd175ea44c46?w=600&h=800",
+      "imageHint": "book logo"
+    },
+    {
+      "id": "python-book-9",
+      "description": "Thinking Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1595452767427-0905ad9b036d?w=600&h=800",
+      "imageHint": "question mark"
+    },
+    {
+      "id": "python-book-10",
+      "description": "General Python book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762242298589-582f5f6c3fb1?w=600&h=800",
+      "imageHint": "programming abstract"
+    },
+    {
       "id": "dsa-book-1",
-      "description": "A maze or labyrinth, representing algorithms.",
-      "imageUrl": "https://images.unsplash.com/photo-1697268037348-41ad8adda0cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWF6ZSUyMGFsZ29yaXRobXxlbnwwfHx8fDE3Njc1ODc4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Maze algorithm DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1697268037348-41ad8adda0cf?w=600&h=800",
       "imageHint": "maze algorithm"
     },
     {
       "id": "dsa-book-2",
-      "description": "Interconnected nodes for a data structures book.",
-      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxub2RlcyUyMG5ldHdvcmt8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Interconnected nodes DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?w=600&h=800",
       "imageHint": "nodes network"
     },
     {
       "id": "dsa-book-3",
-      "description": "A brain graphic, representing problem solving.",
-      "imageUrl": "https://images.unsplash.com/photo-1737268421113-e79734b2cca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxicmFpbiUyMGxvZ2ljfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Brain logic DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1737268421113-e79734b2cca3?w=600&h=800",
       "imageHint": "brain logic"
     },
     {
       "id": "dsa-book-4",
-      "description": "A tree data structure visualization.",
-      "imageUrl": "https://images.unsplash.com/photo-1683204108556-71950e77d888?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmVlJTIwc3RydWN0dXJlfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Tree structure DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1683204108556-71950e77d888?w=600&h=800",
       "imageHint": "tree structure"
     },
     {
       "id": "dsa-book-5",
-      "description": "A key and lock, for 'cracking the interview'.",
-      "imageUrl": "https://images.unsplash.com/photo-1600504535369-63434b3c9324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a2V5JTIwbG9ja3xlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Key lock for interview book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1600504535369-63434b3c9324?w=600&h=800",
       "imageHint": "key lock"
     },
     {
+      "id": "dsa-book-6",
+      "description": "Analysis DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=600&h=800",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "dsa-book-7",
+      "description": "In-depth DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?w=600&h=800",
+      "imageHint": "abstract circuits"
+    },
+    {
+      "id": "dsa-book-8",
+      "description": "Applications DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?w=600&h=800",
+      "imageHint": "blueprint design"
+    },
+    {
+      "id": "dsa-book-9",
+      "description": "C++ DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1763571083747-2ca951007073?w=600&h=800",
+      "imageHint": "typography code"
+    },
+    {
+      "id": "dsa-book-10",
+      "description": "Classic DSA book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1712597784971-26efcf1f2147?w=600&h=800",
+      "imageHint": "tech minimal"
+    },
+    {
+      "id": "fit-book-1",
+      "description": "Fundamentals of IT book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1569235186275-626cb53b83ce?w=600&h=800",
+      "imageHint": "file cabinet"
+    },
+    {
+      "id": "fit-book-2",
+      "description": "IT Fundamentals book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1614070152421-6c15c70da96e?w=600&h=800",
+      "imageHint": "server racks"
+    },
+    {
+      "id": "fit-book-3",
+      "description": "Intro to IT book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1765527977786-93d61f48a963?w=600&h=800",
+      "imageHint": "internet globe"
+    },
+    {
+      "id": "fit-book-4",
+      "description": "IT book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1517512006864-7edc3b933137?w=600&h=800",
+      "imageHint": "code inspect"
+    },
+    {
+      "id": "fit-book-5",
+      "description": "IT concepts book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1634245482394-1bcf5ccffcc0?w=600&h=800",
+      "imageHint": "website wireframe"
+    },
+    {
+      "id": "fit-book-6",
+      "description": "Computer fundamentals book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1571845615528-6d8d60c459ef?w=600&h=800",
+      "imageHint": "retro computer"
+    },
+    {
+      "id": "fit-book-7",
+      "description": "IT Today book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1643193855567-df3430740538?w=600&h=800",
+      "imageHint": "modern design"
+    },
+    {
+      "id": "fit-book-8",
+      "description": "Comp Fund & IT book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1743208552232-a091090f5e1b?w=600&h=800",
+      "imageHint": "architecture lines"
+    },
+    {
+      "id": "fit-book-9",
+      "description": "IT Tools book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1600504535369-63434b3c9324?w=600&h=800",
+      "imageHint": "key lock"
+    },
+    {
+      "id": "fit-book-10",
+      "description": "Foundations of IT book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762424361843-afd35cbd9706?w=600&h=800",
+      "imageHint": "network lines"
+    },
+    {
+      "id": "co-book-1",
+      "description": "CO & Arch book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?w=600&h=800",
+      "imageHint": "abstract circuits"
+    },
+    {
+      "id": "co-book-2",
+      "description": "Comp Sys Arch book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?w=600&h=800",
+      "imageHint": "blueprint design"
+    },
+    {
+      "id": "co-book-3",
+      "description": "Computer Org book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648568618549-792f70b2942c?w=600&h=800",
+      "imageHint": "digital landscape"
+    },
+    {
+      "id": "co-book-4",
+      "description": "Comp Arch Quant Approach book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=600&h=800",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "co-book-5",
+      "description": "CO & Design book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1595446472721-4b7aa63a2bc7?w=600&h=800",
+      "imageHint": "color swatches"
+    },
+    {
+      "id": "co-book-6",
+      "description": "Comp Arch & Org book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?w=600&h=800",
+      "imageHint": "geometric shapes"
+    },
+    {
+      "id": "co-book-7",
+      "description": "Structured CO book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1683204108556-71950e77d888?w=600&h=800",
+      "imageHint": "tree structure"
+    },
+    {
+      "id": "co-book-8",
+      "description": "Computer Architecture book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1746470427586-66ed7b83a502?w=600&h=800",
+      "imageHint": "data grid"
+    },
+    {
+      "id": "co-book-9",
+      "description": "Intro to Comp Arch book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1697268037348-41ad8adda0cf?w=600&h=800",
+      "imageHint": "maze algorithm"
+    },
+    {
+      "id": "co-book-10",
+      "description": "CO & Embedded Sys book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1521114978264-2223e08aa0d2?w=600&h=800",
+      "imageHint": "abstract lines"
+    },
+    {
+      "id": "dl-book-1",
+      "description": "DL & Comp Design book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?w=600&h=800",
+      "imageHint": "abstract circuits"
+    },
+    {
+      "id": "dl-book-2",
+      "description": "Digital Design book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?w=600&h=800",
+      "imageHint": "blueprint design"
+    },
+    {
+      "id": "dl-book-3",
+      "description": "Digital Principles book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648568618549-792f70b2942c?w=600&h=800",
+      "imageHint": "digital landscape"
+    },
+    {
+      "id": "dl-book-4",
+      "description": "Digital Electronics book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?w=600&h=800",
+      "imageHint": "geometric shapes"
+    },
+    {
+      "id": "dl-book-5",
+      "description": "Digital Logic Design book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1765445665911-de7564a6e994?w=600&h=800",
+      "imageHint": "code geometric"
+    },
+    {
+      "id": "dl-book-6",
+      "description": "DL & State Machine book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1697268037348-41ad8adda0cf?w=600&h=800",
+      "imageHint": "maze algorithm"
+    },
+    {
+      "id": "dl-book-7",
+      "description": "Digital Systems book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1614070152421-6c15c70da96e?w=600&h=800",
+      "imageHint": "server racks"
+    },
+    {
+      "id": "dl-book-8",
+      "description": "Funda of Digital Circuits book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762242298589-582f5f6c3fb1?w=600&h=800",
+      "imageHint": "programming abstract"
+    },
+    {
+      "id": "dl-book-9",
+      "description": "Digital Logic Design book cover 2.",
+      "imageUrl": "https://images.unsplash.com/photo-1712597784971-26efcf1f2147?w=600&h=800",
+      "imageHint": "tech minimal"
+    },
+    {
+      "id": "dl-book-10",
+      "description": "Switching Theory book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762424361843-afd35cbd9706?w=600&h=800",
+      "imageHint": "network lines"
+    },
+    {
+      "id": "math-book-1",
+      "description": "Adv Eng Math book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1746470427586-66ed7b83a502?w=600&h=800",
+      "imageHint": "data grid"
+    },
+    {
+      "id": "math-book-2",
+      "description": "Higher Eng Math book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648475236029-9fff821a84e2?w=600&h=800",
+      "imageHint": "clean modern"
+    },
+    {
+      "id": "math-book-3",
+      "description": "Eng Math book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1743208552232-a091090f5e1b?w=600&h=800",
+      "imageHint": "architecture lines"
+    },
+    {
+      "id": "math-book-4",
+      "description": "Discrete Math book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?w=600&h=800",
+      "imageHint": "geometric shapes"
+    },
+    {
+      "id": "math-book-5",
+      "description": "Discrete Math Structures book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1683204108556-71950e77d888?w=600&h=800",
+      "imageHint": "tree structure"
+    },
+    {
+      "id": "math-book-6",
+      "description": "Linear Algebra book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1521114978264-2223e08aa0d2?w=600&h=800",
+      "imageHint": "abstract lines"
+    },
+    {
+      "id": "math-book-7",
+      "description": "Calculus book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=600&h=800",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "math-book-8",
+      "description": "Eng Math book cover 2.",
+      "imageUrl": "https://images.unsplash.com/photo-1763571083747-2ca951007073?w=600&h=800",
+      "imageHint": "typography code"
+    },
+    {
+      "id": "math-book-9",
+      "description": "Applied Math book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?w=600&h=800",
+      "imageHint": "nodes network"
+    },
+    {
+      "id": "math-book-10",
+      "description": "Higher Algebra book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1737268421113-e79734b2cca3?w=600&h=800",
+      "imageHint": "brain logic"
+    },
+    {
+      "id": "cpp-book-1",
+      "description": "OOP C++ book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1683204108556-71950e77d888?w=600&h=800",
+      "imageHint": "tree structure"
+    },
+    {
+      "id": "cpp-book-2",
+      "description": "The C++ Language book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1763571083747-2ca951007073?w=600&h=800",
+      "imageHint": "typography code"
+    },
+    {
+      "id": "cpp-book-3",
+      "description": "Programming with C++ book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762242298589-582f5f6c3fb1?w=600&h=800",
+      "imageHint": "programming abstract"
+    },
+    {
+      "id": "cpp-book-4",
+      "description": "C++ How to Program book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1634245482394-1bcf5ccffcc0?w=600&h=800",
+      "imageHint": "website wireframe"
+    },
+    {
+      "id": "cpp-book-5",
+      "description": "OOP in C++ book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?w=600&h=800",
+      "imageHint": "nodes network"
+    },
+    {
+      "id": "cpp-book-6",
+      "description": "Yashavant Kanetkar C++ book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1765445665911-de7564a6e994?w=600&h=800",
+      "imageHint": "code geometric"
+    },
+    {
+      "id": "cpp-book-7",
+      "description": "Beginning C++ book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1697268037348-41ad8adda0cf?w=600&h=800",
+      "imageHint": "maze algorithm"
+    },
+    {
+      "id": "cpp-book-8",
+      "description": "Principles & Practice C++ book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?w=600&h=800",
+      "imageHint": "blueprint design"
+    },
+    {
+      "id": "cpp-book-9",
+      "description": "Let Us C++ book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1571845615528-6d8d60c459ef?w=600&h=800",
+      "imageHint": "retro computer"
+    },
+    {
+      "id": "cpp-book-10",
+      "description": "C++ Primer book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1712597784971-26efcf1f2147?w=600&h=800",
+      "imageHint": "tech minimal"
+    },
+    {
       "id": "dbms-book-1",
-      "description": "Organized file cabinets, representing databases.",
-      "imageUrl": "https://images.unsplash.com/photo-1569235186275-626cb53b83ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaWxlJTIwY2FiaW5ldHxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "DB System Concepts book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1569235186275-626cb53b83ce?w=600&h=800",
       "imageHint": "file cabinet"
     },
     {
       "id": "dbms-book-2",
-      "description": "Clean, structured data grid.",
-      "imageUrl": "https://images.unsplash.com/photo-1746470427586-66ed7b83a502?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGF0YSUyMGdyaWR8ZW58MHx8fHwxNzY3NTg3ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "data grid"
-    },
-    {
-      "id": "dbms-book-3",
-      "description": "Server racks for a database book.",
-      "imageUrl": "https://images.unsplash.com/photo-1614070152421-6c15c70da96e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFja3N8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Funda of DB Systems book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1614070152421-6c15c70da96e?w=600&h=800",
       "imageHint": "server racks"
     },
     {
+      "id": "dbms-book-3",
+      "description": "DBMS book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1746470427586-66ed7b83a502?w=600&h=800",
+      "imageHint": "data grid"
+    },
+    {
       "id": "dbms-book-4",
-      "description": "Network lines connecting points.",
-      "imageUrl": "https://images.unsplash.com/photo-1762424361843-afd35cbd9706?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuZXR3b3JrJTIwbGluZXN8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Intro to DB Systems book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762424361843-afd35cbd9706?w=600&h=800",
       "imageHint": "network lines"
     },
     {
       "id": "dbms-book-5",
-      "description": "A blueprint design, for 'designing applications'.",
-      "imageUrl": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibHVlcHJpbnQlMjBkZXNpZ258ZW58MHx8fHwxNzY3NTEzMDc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "DB Systems Design book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?w=600&h=800",
       "imageHint": "blueprint design"
     },
     {
+      "id": "dbms-book-6",
+      "description": "DBMS by Gupta book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?w=600&h=800",
+      "imageHint": "abstract circuits"
+    },
+    {
+      "id": "dbms-book-7",
+      "description": "DB Systems by Connolly book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?w=600&h=800",
+      "imageHint": "nodes network"
+    },
+    {
+      "id": "dbms-book-8",
+      "description": "DBMS by Sinha book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648568618549-792f70b2942c?w=600&h=800",
+      "imageHint": "digital landscape"
+    },
+    {
+      "id": "dbms-book-9",
+      "description": "Funda of DBMS book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1571845615528-6d8d60c459ef?w=600&h=800",
+      "imageHint": "retro computer"
+    },
+    {
+      "id": "dbms-book-10",
+      "description": "Principles of DB Mgmt book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1600504535369-63434b3c9324?w=600&h=800",
+      "imageHint": "key lock"
+    },
+    {
       "id": "web-book-1",
-      "description": "A wireframe of a website.",
-      "imageUrl": "https://images.unsplash.com/photo-1634245482394-1bcf5ccffcc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWJzaXRlJTIwd2lyZWZyYW1lfGVufDB8fHx8MTc2NzU4NzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Web Programming book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1634245482394-1bcf5ccffcc0?w=600&h=800",
       "imageHint": "website wireframe"
     },
     {
       "id": "web-book-2",
-      "description": "Color swatches for a design book.",
-      "imageUrl": "https://images.unsplash.com/photo-1595446472721-4b7aa63a2bc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2xvciUyMHN3YXRjaGVzfGVufDB8fHx8MTc2NzUwMzA0MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "color swatches"
-    },
-    {
-      "id": "web-book-3",
-      "description": "A globe with network lines.",
-      "imageUrl": "https://images.unsplash.com/photo-1765527977786-93d61f48a963?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbnRlcm5ldCUyMGdsb2JlfGVufDB8fHx8MTc2NzUxODA1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Programming WWW book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1765527977786-93d61f48a963?w=600&h=800",
       "imageHint": "internet globe"
     },
     {
-      "id": "web-book-4",
-      "description": "Question marks for 'You Don't Know JS'.",
-      "imageUrl": "https://images.unsplash.com/photo-1595452767427-0905ad9b036d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxxdWVzdGlvbiUyMG1hcmt8ZW58MHx8fHwxNzY3NTg3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "question mark"
-    },
-    {
-      "id": "web-book-5",
-      "description": "A magnifying glass over code.",
-      "imageUrl": "https://images.unsplash.com/photo-1517512006864-7edc3b933137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2RlJTIwaW5zcGVjdHxlbnwwfHx8fDE3Njc1ODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "id": "web-book-3",
+      "description": "Web Technologies book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1517512006864-7edc3b933137?w=600&h=800",
       "imageHint": "code inspect"
     },
     {
-      "id": "logo",
-      "description": "NexusStudy Logo",
-      "imageUrl": "https://images.unsplash.com/photo-1625675714908-fd175ea44c46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxib29rJTIwbG9nb3xlbnwwfHx8fDE3Njc0ODc2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "id": "web-book-4",
+      "description": "Internet & WWW book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1625675714908-fd175ea44c46?w=600&h=800",
       "imageHint": "book logo"
+    },
+    {
+      "id": "web-book-5",
+      "description": "Beginning Web Prog book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1595446472721-4b7aa63a2bc7?w=600&h=800",
+      "imageHint": "color swatches"
+    },
+    {
+      "id": "web-book-6",
+      "description": "Learning Web Design book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1643193855567-df3430740538?w=600&h=800",
+      "imageHint": "modern design"
+    },
+    {
+      "id": "web-book-7",
+      "description": "Web Technologies book cover 2.",
+      "imageUrl": "https://images.unsplash.com/photo-1762424361843-afd35cbd9706?w=600&h=800",
+      "imageHint": "network lines"
+    },
+    {
+      "id": "web-book-8",
+      "description": "Web Programming by Bates book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1762242298589-582f5f6c3fb1?w=600&h=800",
+      "imageHint": "programming abstract"
+    },
+    {
+      "id": "web-book-9",
+      "description": "PHP & MySQL book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1614070152421-6c15c70da96e?w=600&h=800",
+      "imageHint": "server racks"
+    },
+    {
+      "id": "web-book-10",
+      "description": "Web Design with jQuery book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648475236029-9fff821a84e2?w=600&h=800",
+      "imageHint": "clean modern"
+    },
+    {
+      "id": "cg-book-1",
+      "description": "Computer Graphics Hearn book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?w=600&h=800",
+      "imageHint": "geometric shapes"
+    },
+    {
+      "id": "cg-book-2",
+      "description": "CG with OpenGL book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1648568618549-792f70b2942c?w=600&h=800",
+      "imageHint": "digital landscape"
+    },
+    {
+      "id": "cg-book-3",
+      "description": "CG Principles & Practice book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654394-36a7bc2da288?w=600&h=800",
+      "imageHint": "blueprint design"
+    },
+    {
+      "id": "cg-book-4",
+      "description": "CG Harrington book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=600&h=800",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "cg-book-5",
+      "description": "Funda of CG book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1521114978264-2223e08aa0d2?w=600&h=800",
+      "imageHint": "abstract lines"
+    },
+    {
+      "id": "cg-book-6",
+      "description": "Intro to CG book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1697268037348-41ad8adda0cf?w=600&h=800",
+      "imageHint": "maze algorithm"
+    },
+    {
+      "id": "cg-book-7",
+      "description": "CG Using OpenGL book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1749006590639-e749e6b7d84c?w=600&h=800",
+      "imageHint": "abstract circuits"
+    },
+    {
+      "id": "cg-book-8",
+      "description": "CG Xiang book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1765445665911-de7564a6e994?w=600&h=800",
+      "imageHint": "code geometric"
+    },
+    {
+      "id": "cg-book-9",
+      "description": "Interactive CG book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?w=600&h=800",
+      "imageHint": "nodes network"
+    },
+    {
+      "id": "cg-book-10",
+      "description": "CG & Multimedia book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1743208552232-a091090f5e1b?w=600&h=800",
+      "imageHint": "architecture lines"
+    },
+    {
+      "id": "dm-book-1",
+      "description": "Digital Marketing Gupta book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1595452767427-0905ad9b036d?w=600&h=800",
+      "imageHint": "question mark"
+    },
+    {
+      "id": "dm-book-2",
+      "description": "DM Strategy book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1737268421113-e79734b2cca3?w=600&h=800",
+      "imageHint": "brain logic"
+    },
+    {
+      "id": "dm-book-3",
+      "description": "DM Essentials book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1600504535369-63434b3c9324?w=600&h=800",
+      "imageHint": "key lock"
+    },
+    {
+      "id": "dm-book-4",
+      "description": "Understanding DM book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1517512006864-7edc3b933137?w=600&h=800",
+      "imageHint": "code inspect"
+    },
+    {
+      "id": "dm-book-5",
+      "description": "DM Concepts & Cases book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1569235186275-626cb53b83ce?w=600&h=800",
+      "imageHint": "file cabinet"
+    },
+    {
+      "id": "dm-book-6",
+      "description": "Internet Marketing book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1765527977786-93d61f48a963?w=600&h=800",
+      "imageHint": "internet globe"
+    },
+    {
+      "id": "dm-book-7",
+      "description": "DM for Dummies book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1625675714908-fd175ea44c46?w=600&h=800",
+      "imageHint": "book logo"
+    },
+    {
+      "id": "dm-book-8",
+      "description": "DM & Social Media book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1752155530542-2f6649205093?w=600&h=800",
+      "imageHint": "nodes network"
+    },
+    {
+      "id": "dm-book-9",
+      "description": "Online Marketing book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1643193855567-df3430740538?w=600&h=800",
+      "imageHint": "modern design"
+    },
+    {
+      "id": "dm-book-10",
+      "description": "DM Analytics book cover.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=600&h=800",
+      "imageHint": "data visualization"
     }
   ]
 }
