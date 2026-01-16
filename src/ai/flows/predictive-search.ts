@@ -53,7 +53,13 @@ const predictiveSearchFlow = ai.defineFlow(
     outputSchema: PredictiveSearchOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
-    return output!;
+    try {
+      const {output} = await prompt(input);
+      return output!;
+    } catch (error) {
+      console.error("Error fetching search suggestions:", error);
+      // On error, return an empty list of suggestions to prevent crashing.
+      return { suggestions: [] };
+    }
   }
 );
