@@ -37,9 +37,9 @@ export const useFavorites = () => {
         const newFavorites = new Set(prev);
         newFavorites.add(bookId);
         updateLocalStorage(newFavorites);
-        toast({ title: 'Added to favorites!' });
         return newFavorites;
       });
+      toast({ title: 'Added to favorites!' });
     },
     [toast]
   );
@@ -50,9 +50,9 @@ export const useFavorites = () => {
         const newFavorites = new Set(prev);
         newFavorites.delete(bookId);
         updateLocalStorage(newFavorites);
-        toast({ title: 'Removed from favorites' });
         return newFavorites;
       });
+      toast({ title: 'Removed from favorites' });
     },
     [toast]
   );
